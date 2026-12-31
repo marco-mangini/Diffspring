@@ -2,8 +2,6 @@
 
 **Differentiable Simulation for Inverse Parameter Estimation and Optimal Control of Mass–Spring Networks**
 
-Independent research project by Marco Mangini.
-
 DiffSpring is a JAX-based differentiable simulator of damped planar mass–spring networks. It investigates two distinct optimization problems: identifying unknown mechanical parameters from observed trajectories and designing finite-horizon, open-loop control forces for known dynamics. The central question is when minimizing a numerical objective leads to a physically meaningful solution.
 
 **[Read the complete research manuscript (PDF, version 1.0)](paper/DiffSpring_v1.pdf)**
@@ -54,7 +52,7 @@ requirements.txt
 | [06 — 2D grid](notebooks/06_grid_2d.ipynb) | Structural observability, sensor selection and damage reconstruction |
 | [07 — Optimal control in 2D](notebooks/07_optimal_control_2d.ipynb) | Bounded indirect actuation, tracking and control trade-offs |
 
-## Getting started
+## Reproducing the experiments
 
 The archived notebooks were saved with Python 3.11.15. Python 3.11 is recommended. From the repository root, using an active Python environment:
 
@@ -70,4 +68,4 @@ Saved outputs are included for inspection without executing the experiments. The
 
 ## Manuscript
 
-[DiffSpring: Differentiable Simulation for Inverse Parameter Estimation and Optimal Control of Mass–Spring Networks](paper/DiffSpring_v1.pdf), complete manuscript, version 1.0. This is an independent research manuscript, not a peer-reviewed publication.
+[DiffSpring: Differentiable Simulation for Inverse Parameter Estimation and Optimal Control of Mass–Spring Networks](paper/DiffSpring_v1.pdf), complete manuscript, version 1.0.
